@@ -1,3 +1,12 @@
-[gd_scene format=3 uid="uid://c8e0pislu4cfa"]
+[gd_scene format=3 uid="uid://ri56se524kmg"]
 
-[node name="Node2D" type="Node2D" unique_id=174175798]
+[ext_resource type="Script" uid="uid://c7nkvtn8idxbm" path="res://node_2d.gd" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://dokeau4m6fqgn" path="res://assest/knight.png" id="2_0e48y"]
+
+[node name="Node2D" type="Node2D" unique_id=1614706914]
+script = ExtResource("1_wtcfe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=915118073]
+position = Vector2(10, -10)
+scale = Vector2(1.625, 1.625)
+texture = ExtResource("2_0e48y")

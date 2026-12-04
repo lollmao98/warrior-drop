@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://drqhmppq8hm58"]
+
+[ext_resource type="Script" uid="uid://c4j8whxvrngx1" path="res://Title_Screen.gd" id="1_fqm6y"]
+[ext_resource type="Texture2D" uid="uid://b4qqw5p4j6mci" path="res://assest/backgrounds/main.png" id="2_fqm6y"]
+
+[node name="Title_Screen" type="Node2D" unique_id=2126067725]
+script = ExtResource("1_fqm6y")
+
+[node name="Background" type="TextureRect" parent="." unique_id=969603126]
+offset_left = -2.000002
+offset_top = -1.0000019
+offset_right = 2998.0
+offset_bottom = 1999.0
+scale = Vector2(0.38386166, 0.36872402)
+texture = ExtResource("2_fqm6y")
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=724700865]
+offset_left = 633.0
+offset_top = 88.0
+offset_right = 1385.0
+offset_bottom = 250.0
+scale = Vector2(0.61364913, 0.8513835)
+theme_override_constants/outline_size = 40
+theme_override_font_sizes/normal_font_size = 100
+theme_override_font_sizes/bold_font_size = 16
+theme_override_font_sizes/bold_italics_font_size = 16
+theme_override_font_sizes/italics_font_size = 16
+theme_override_font_sizes/mono_font_size = 16
+bbcode_enabled = true
+text = "Warrior Drop"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+context_menu_enabled = true
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1128292552]
+offset_left = 710.0
+offset_top = 242.0
+offset_right = 884.0
+offset_bottom = 367.0
+scale = Vector2(1.4981682, 1.4981682)
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=714854236]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 22
+text = "Start The GAME"
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=2020254467]
+visible = false
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 22
+text = "Settings"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=830189866]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 22
+text = "Quit"
+
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]

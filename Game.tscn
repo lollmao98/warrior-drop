@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://c8e0pislu4cfa"]
+
+[ext_resource type="Texture2D" uid="uid://dmve2kha0th01" path="res://assest/backgrounds/fight.png" id="1_wbfu4"]
+[ext_resource type="Script" uid="uid://c6k1pjsn0b7xx" path="res://Game.gd" id="1_xkndl"]
+[ext_resource type="PackedScene" uid="uid://ri56se524kmg" path="res://node_2d.tscn" id="2_sb48q"]
+[ext_resource type="Script" uid="uid://deombfyeu16l7" path="res://conductor.gd" id="3_u44n3"]
+[ext_resource type="Texture2D" uid="uid://nj7dkkgksrgb" path="res://assest/Arrow 0.png" id="4_t88pq"]
+
+[node name="Main" type="Node2D" unique_id=174175798]
+script = ExtResource("1_xkndl")
+note_scene = ExtResource("2_sb48q")
+
+[node name="Background" type="TextureRect" parent="." unique_id=269372665]
+offset_left = -2.000002
+offset_top = -1.0000019
+offset_right = 2998.0
+offset_bottom = 1999.0
+scale = Vector2(0.38386166, 0.36872402)
+texture = ExtResource("1_wbfu4")
+
+[node name="Line" type="ColorRect" parent="." unique_id=49511355]
+offset_left = -1.0
+offset_top = 580.0
+offset_right = 494.0
+offset_bottom = 590.0
+color = Color(0.4271913, 7.70092e-07, 0.25691664, 1)
+
+[node name="Receptors" type="Node2D" parent="." unique_id=1741884744]
+
+[node name="A" type="Sprite2D" parent="Receptors" unique_id=1322481092]
+position = Vector2(36.000004, 585)
+scale = Vector2(0.39285713, 0.39285713)
+texture = ExtResource("4_t88pq")
+
+[node name="W" type="Sprite2D" parent="Receptors" unique_id=1843403272]
+position = Vector2(136.34944, 583.4446)
+rotation = 1.5768938
+scale = Vector2(0.36707085, 0.36707085)
+texture = ExtResource("4_t88pq")
+
+[node name="S" type="Sprite2D" parent="Receptors" unique_id=1370853702]
+position = Vector2(257.00003, 585)
+rotation = -1.5707964
+scale = Vector2(0.3607168, 0.3607168)
+texture = ExtResource("4_t88pq")
+
+[node name="D" type="Sprite2D" parent="Receptors" unique_id=417056696]
+position = Vector2(391, 583.99994)
+rotation = -3.1415927
+scale = Vector2(0.42653057, 0.42653054)
+texture = ExtResource("4_t88pq")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=459852738]
+
+[node name="Conductor" type="Node" parent="AudioStreamPlayer" unique_id=593884708]
+script = ExtResource("3_u44n3")
