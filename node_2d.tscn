@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://ri56se524kmg"]
 
 [ext_resource type="Script" uid="uid://c7nkvtn8idxbm" path="res://node_2d.gd" id="1_wtcfe"]
-[ext_resource type="Texture2D" uid="uid://dokeau4m6fqgn" path="res://assest/knight.png" id="2_0e48y"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wtcfe"]
+load_path = "res://.godot/imported/knight.png-9a8c6b1d339dbf02cc46137c6ae4ed4f.ctex"
 
 [node name="Node2D" type="Node2D" unique_id=1614706914]
 script = ExtResource("1_wtcfe")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=915118073]
-position = Vector2(10, -10)
-scale = Vector2(1.625, 1.625)
-texture = ExtResource("2_0e48y")
+position = Vector2(-3.2499998, -28.249998)
+scale = Vector2(1.9843749, 1.9843749)
+texture = SubResource("CompressedTexture2D_wtcfe")

@@ -14,6 +14,14 @@ offset_bottom = 1999.0
 scale = Vector2(0.38386166, 0.36872402)
 texture = ExtResource("2_fqm6y")
 
+[node name="Label" type="Label" parent="." unique_id=841088525]
+offset_left = 6.0
+offset_top = 680.0
+offset_right = 187.0
+offset_bottom = 729.0
+text = "Credit used music from
+WaterFlame"
+
 [node name="Title" type="RichTextLabel" parent="." unique_id=724700865]
 offset_left = 633.0
 offset_top = 88.0

@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ri56se524kmg" path="res://node_2d.tscn" id="2_sb48q"]
 [ext_resource type="Script" uid="uid://deombfyeu16l7" path="res://conductor.gd" id="3_u44n3"]
 [ext_resource type="Texture2D" uid="uid://nj7dkkgksrgb" path="res://assest/Arrow 0.png" id="4_t88pq"]
+[ext_resource type="AudioStream" uid="uid://birjin3rd68ue" path="res://assest/Jumper.mp3" id="5_r0x5m"]
 
 [node name="Main" type="Node2D" unique_id=174175798]
 script = ExtResource("1_xkndl")
@@ -23,7 +24,6 @@ offset_left = -1.0
 offset_top = 580.0
 offset_right = 494.0
 offset_bottom = 590.0
-color = Color(0.4271913, 7.70092e-07, 0.25691664, 1)
 
 [node name="Receptors" type="Node2D" parent="." unique_id=1741884744]
 
@@ -51,6 +51,8 @@ scale = Vector2(0.42653057, 0.42653054)
 texture = ExtResource("4_t88pq")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=459852738]
+stream = ExtResource("5_r0x5m")
 
 [node name="Conductor" type="Node" parent="AudioStreamPlayer" unique_id=593884708]
 script = ExtResource("3_u44n3")
+bpm = 178.0
